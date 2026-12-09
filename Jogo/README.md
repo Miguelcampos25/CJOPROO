@@ -37,8 +37,6 @@ O jogo é um arquivo só: `VagaLume.cpp`.
 g++ VagaLume.cpp -o VagaLume.exe -std=c++17 -IC:/raylib/raylib/src -LC:/raylib/raylib/src -lraylib -lopengl32 -lgdi32 -lwinmm
 ```
 
-**Qt Creator:** veja a pasta [`QtCreator`](../QtCreator).
-
 ## Arquivos
 
 - `VagaLume.cpp`: código-fonte do jogo
